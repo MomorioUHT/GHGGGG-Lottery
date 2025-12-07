@@ -1,0 +1,7 @@
+name: GHGGGG-Lottery
+version: 1.0
+main: com.momoriouht.ghgggglottery.LotteryPlugin
+api-version: 1.21
+commands:
+    random:
+        description: Start the lottery rolling.
